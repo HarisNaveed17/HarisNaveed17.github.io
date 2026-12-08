@@ -9,11 +9,12 @@ defineProps({ profile: Object })
       <h1 class="font-tahoma text-xl font-bold">{{ profile.name }}</h1>
       <div class="flex-1 flex justify-end">
         <a
-          href="/pdf/Naveed_Haris_resume.pdf"
-          download="Naveed_Haris_resume.pdf"
+          href="https://haris-naveed.tiiny.site/"
+          target="_blank"
+          rel="noopener"
           class="h-6 text-xxs border border-twilight-blue bg-button-submit rounded-sm leading-loose px-3 hover:shadow-button-submit-hover cursor-pointer active:bg-button-clicked font-trebuchet-pixel"
         >
-          Download PDF
+          View PDF
         </a>
       </div>
     </div>

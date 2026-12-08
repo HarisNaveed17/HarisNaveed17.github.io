@@ -64,9 +64,9 @@
            class="text-sm border border-gray-400 px-2 py-1 hover:bg-gray-100 rounded">
           Substack
         </a>
-        <a href="/pdf/Naveed_Haris_resume.pdf" target="_blank"
+        <a href="https://haris-naveed.tiiny.site/" target="_blank" rel="noopener"
            class="text-sm border border-gray-400 px-2 py-1 hover:bg-gray-100 rounded">
-          Resume - 2026
+          Resume
         </a>
       </div>
     </section>
